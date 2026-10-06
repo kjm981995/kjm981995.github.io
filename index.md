@@ -14,7 +14,7 @@ My research focuses on <strong>reward-maximizing generative AI</strong>, explori
 
 ## News
 
-- **[2026.08]** Two papers (<a href="https://arxiv.org/abs/2601.03018">Dimentia-R1</a>, <a href="https://arxiv.org/abs/2603.17677">ARAM</a>) are accecpted to EMNLP 2026.
+- **[2026.08]** Two papers (<a href="https://arxiv.org/abs/2601.03018">Dementia-R1</a>, <a href="https://arxiv.org/abs/2603.17677">ARAM</a>) are accecpted to EMNLP 2026.
 - **[2026.06]** Our paper (<a href="https://arxiv.org/abs/2605.08704">AgentPSO</a>) is accecpted to 3rd ICML Workshop (AI4Math) 2026.
 - **[2026.05]** I started internship at Sony!
 - **[2026.05]** Our paper (<a href="https://arxiv.org/abs/2505.19075">Universal Reasoner</a>) is accecpted to ICML 2026.
